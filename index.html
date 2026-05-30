@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#05020a" />
+    <meta name="description" content="A love story for Habeeba — three months together across the distance." />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" href="./assets/icons/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./assets/icons/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./assets/css/styles.css" />
+    <link rel="stylesheet" href="./assets/css/pages.css" />
+    <link rel="stylesheet" href="./assets/css/secret.css" />
+    <title>For my Habeeba — 3 Months</title>
+  </head>
+  <body data-page="journey">
+    <a class="skip-link" href="#intro">Skip to content</a>
+    <noscript><p class="no-js-banner">Please enable JavaScript for the full experience.</p></noscript>
+
+    <div class="progress-bar" id="progressBar" role="progressbar" aria-label="Journey progress" aria-valuemin="0" aria-valuemax="100"></div>
+
+    <button class="floating-audio-btn" type="button" aria-pressed="false" data-audio-toggle aria-label="Toggle ambient music">
+      <svg class="icon-play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+      <svg class="icon-pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:none"><rect x="6" y="4" width="4" height="16"></rect><rect x="14" y="4" width="4" height="16"></rect></svg>
+    </button>
+
+    <div class="ambient-mesh" data-parallax="0.05" aria-hidden="true">
+      <div class="mesh-orb orb-1"></div>
+      <div class="mesh-orb orb-2"></div>
+      <div class="mesh-orb orb-3"></div>
+    </div>
+    <div class="ambient" data-ambient aria-hidden="true"></div>
+
+    <div class="loading-screen" data-loader>
+      <div class="loader-content">
+        <div class="loader-heart" aria-hidden="true"></div>
+        <p class="loader-text">Crafting our story...</p>
+        <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+      </div>
+    </div>
+
+    <div class="cursor-glow" data-cursor aria-hidden="true"></div>
+
+    <!-- INTRO -->
+    <section id="intro" class="journey-section hero">
+      <div class="hero-content glass-panel" data-animate>
+        <p class="chip">29 Feb 2026 · 29 May 2026</p>
+        <h1 class="title" data-hero-title>three months with <span class="text-highlight">my Habeeba</span> — and my favorite place is still <span class="text-highlight">your heart.</span></h1>
+        <p class="tagline" data-hero-tagline>I made this for my kitty. us, far apart, still choosing each other.</p>
+        <div class="hero-actions">
+          <button class="btn pulse" type="button" onclick="document.getElementById('timeline').scrollIntoView({behavior:'smooth'})">Tap to Begin</button>
+        </div>
+        <p class="heartbeat-line" aria-hidden="true"><span class="heartbeat-dot"></span> heartbeat mode on</p>
+      </div>
+      <div class="scroll-indicator" role="button" tabindex="0" onclick="document.getElementById('timeline').scrollIntoView({behavior:'smooth'})" onkeydown="if(event.key==='Enter')this.click()">
+        <span class="caption-hand">Scroll down</span>
+        <div class="mouse-icon"><div class="wheel"></div></div>
+      </div>
+    </section>
+
+    <!-- OUR STORY -->
+    <section id="timeline" class="journey-section timeline-section">
+      <header class="page-header" data-animate>
+        <h2 class="title">Our Story</h2>
+        <p class="sub">From the first message to three months of growing together — across every mile.</p>
+      </header>
+      <div class="timeline" data-timeline aria-label="Relationship timeline"></div>
+    </section>
+
+    <!-- WHY HABEEBA -->
+    <section id="special" class="journey-section why-section">
+      <header class="page-header" data-animate>
+        <h2 class="title" data-why-heading>Why my Habeeba</h2>
+        <p class="sub" data-why-sub>not a speech. just how I feel.</p>
+      </header>
+      <div class="why-essay glass-panel" data-why-you></div>
+    </section>
+
+    <!-- MEMORIES -->
+    <section id="gallery" class="journey-section gallery-section" data-heart-zone>
+      <header class="page-header" data-animate>
+        <h2 class="title">Memories</h2>
+        <p class="sub" data-memories-sub>Our memory wall, Habeeba — tap any card. Swipe on mobile.</p>
+        <p class="memory-counter text-highlight" data-memory-counter>0 memories captured</p>
+      </header>
+      <div class="gallery-swipe-wrap">
+        <div class="gallery-track" data-gallery-track></div>
+        <div class="gallery-dots" data-gallery-dots></div>
+      </div>
+      <div class="gallery-grid-fallback" data-gallery aria-hidden="true"></div>
+      <div class="gallery-note-block" data-gallery-note></div>
+    </section>
+
+    <!-- LETTER -->
+    <section id="letter" class="journey-section letter-section">
+      <header class="page-header" data-animate>
+        <h2 class="title" data-letter-heading>A letter for my kitty</h2>
+        <p class="sub" data-letter-sub>nothing fancy. just me.</p>
+      </header>
+      <article class="letter glass-panel" data-animate>
+        <span class="caption-hand typing-text" data-typewriter></span>
+        <div id="letterBody" class="letter-body"></div>
+        <p class="signature">Forever yours</p>
+      </article>
+    </section>
+
+    <!-- HEALING TOGETHER -->
+    <section id="fights" class="journey-section healing-section">
+      <header class="page-header" data-animate>
+        <h2 class="title">Healing Together</h2>
+        <p class="sub">How difficult moments became growth, understanding, and strength.</p>
+      </header>
+      <div data-healing></div>
+    </section>
+
+    <!-- INTERACTIVE -->
+    <section id="interactive" class="journey-section">
+      <header class="page-header" data-animate>
+        <h2 class="title">Little Things About Us</h2>
+        <p class="sub" data-interactive-sub>Tap, hold, and play — made just for Habeeba and us.</p>
+      </header>
+      <div class="interactive-grid">
+        <article class="panel glass-panel" data-animate>
+          <h3 class="panel-title">Love Meter</h3>
+          <div class="meter"><span data-meter></span></div>
+          <p class="sub">97% love for my kitty — and climbing...</p>
+        </article>
+        <article class="panel glass-panel" data-animate>
+          <h3 class="panel-title">Since First Talk</h3>
+          <p class="counter-text text-highlight" data-counter>Loading...</p>
+          <p class="caption-hand" data-since></p>
+        </article>
+        <article class="panel glass-panel" data-animate>
+          <h3 class="panel-title">Random Sweet Message</h3>
+          <p class="sub" data-random-message></p>
+          <button class="btn secondary" type="button" data-new-message>One More</button>
+        </article>
+        <article class="panel glass-panel" data-animate>
+          <h3 class="panel-title">how well do you know us?</h3>
+          <div data-quiz></div>
+        </article>
+        <article class="panel glass-panel secret-panel" data-animate>
+          <h3 class="panel-title">A Hidden Chapter</h3>
+          <p class="sub" data-secret-panel-sub>tap when you're ready, my love.</p>
+          <button class="btn pulse secret-open-btn" type="button" data-secret-open>Open this, kitty ❤️</button>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECRET MESSAGE CTA (before finale) -->
+    <section id="secret" class="journey-section secret-cta-section" data-animate>
+      <div class="secret-cta glass-panel">
+        <p class="chip">Hidden Chapter</p>
+        <h2 class="title" style="font-size: clamp(1.6rem, 5vw, 2.4rem);" data-secret-cta-title>kitty, you found it.</h2>
+        <p class="sub" data-secret-cta-sub>I saved this only for you.</p>
+        <button class="btn pulse secret-open-btn" type="button" data-secret-open>Open this, kitty ❤️</button>
+      </div>
+    </section>
+
+    <!-- FINALE -->
+    <section id="finale" class="journey-section finale">
+      <div class="finale-hearts" aria-hidden="true"></div>
+      <canvas class="confetti-canvas" data-confetti aria-hidden="true"></canvas>
+      <div class="finale-content glass-panel finale-pulse" data-animate>
+        <p class="chip finale-badge" data-finale-badge>3 Months Together</p>
+        <p class="finale-days-wrap"><span class="finale-days" data-finale-days>0</span> days together</p>
+        <h1 class="title" data-finale-title></h1>
+        <p class="sub finale-subtitle" data-finale-subtitle>you're my calm, my laugh, and my favorite person. that's you, kitty.</p>
+        <p class="finale-message" data-finale-message></p>
+        <p class="caption-hand finale-quote" data-finale-quote>thank you for being mine, kitty.</p>
+        <button class="btn pulse" type="button" onclick="window.scrollTo({top:0,behavior:'smooth'})">Replay Journey</button>
+      </div>
+    </section>
+
+    <!-- Secret Message cinematic reveal -->
+    <div class="secret-overlay" data-secret-overlay hidden role="dialog" aria-modal="true" aria-labelledby="secretTitle">
+      <button type="button" class="secret-close-btn" data-secret-close aria-label="Close secret message">&times;</button>
+      <div class="secret-backdrop"></div>
+      <div class="secret-heartbeat" aria-hidden="true"></div>
+      <div class="secret-particles" aria-hidden="true"></div>
+      <div class="secret-hearts-layer" data-secret-hearts aria-hidden="true"></div>
+      <div class="secret-stage">
+        <div class="secret-envelope" data-secret-envelope aria-hidden="true">
+          <div class="envelope-body"></div>
+          <div class="envelope-flap"></div>
+          <div class="envelope-letter-peek"></div>
+        </div>
+        <article class="secret-card" data-secret-card aria-labelledby="secretTitle">
+          <h2 id="secretTitle" class="visually-hidden">Secret message</h2>
+          <div class="secret-lines" data-secret-lines></div>
+          <p class="secret-closing" data-secret-closing></p>
+          <div class="secret-actions">
+            <button type="button" class="btn pulse" data-secret-replay>Replay Secret Message</button>
+          </div>
+          <span class="secret-pulse-heart" aria-hidden="true">❤️</span>
+        </article>
+      </div>
+    </div>
+
+    <div class="modal" data-modal role="dialog" aria-modal="true" aria-label="Memory detail">
+      <div class="modal-card glass-panel">
+        <button class="modal-close-btn" type="button" aria-label="Close">&times;</button>
+        <div class="modal-image"></div>
+        <p class="sub modal-caption-text" data-modal-caption></p>
+      </div>
+    </div>
+
+    <audio data-audio loop preload="none">
+      <source src="./assets/media/ambient.mp3" type="audio/mpeg" />
+    </audio>
+
+    <script type="module" src="./assets/js/main.js"></script>
+  </body>
+</html>

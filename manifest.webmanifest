@@ -1,0 +1,33 @@
+{
+  "name": "For my Habeeba",
+  "short_name": "my kitty",
+  "description": "Something I made for my kitty — three months of us.",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f0b16",
+  "theme_color": "#120d1b",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "./assets/icons/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/icons/favicon.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "letter for my kitty",
+      "short_name": "letter",
+      "url": "./index.html#letter",
+      "description": "read what I wrote"
+    }
+  ]
+}
